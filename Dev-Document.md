@@ -12,6 +12,12 @@ hugo が任意のコンソールにインストールしておく。もしくは
 
 ドラフトを含めたビルドコマンド: `hugo server -D`
 
+## 新しい記事の作成
+
+[Article](https://github.com/burugaria7/myblog/tree/Article) ブランチにいることを確認する。
+
+`hugo new post/hoge.md` コマンドで作成。
+
 ## PUSH & MERGE
 
 1. ローカルでのビルドで問題なければ、originにプッシュ。
