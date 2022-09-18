@@ -1,8 +1,8 @@
 
 ## ブランチ
 
-* 記事を書くときは、記事ブランチにチェックアウトして作業する。
-* 開発を行うときは、開発ブランチにチェックアウトして作業する。
+* 記事を書くときは、[Article](https://github.com/burugaria7/myblog/tree/Article) ブランチにチェックアウトして作業する。
+* 開発を行うときは、[Dev](https://github.com/burugaria7/myblog/tree/Dev) ブランチにチェックアウトして作業する。
 
 ## ビルド
 
